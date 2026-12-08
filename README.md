@@ -1,6 +1,6 @@
 # PhishX – AI based phishing detection
 
-BSc Computer Science project (University of Mumbai, 2025-26) by Vivek Jaiswar.
+BTech Computer Science project (Dyann Prasad Global University, 2026-27) by Riddhit Bhutra.
 Rebuilt from the project report PDF.
 
 | Folder | What | Port |
